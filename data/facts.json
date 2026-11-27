@@ -1,0 +1,181 @@
+{
+  "channel": {
+    "cta": {
+      "ar": "تابعنا لحقيقة غريبة جديدة كل يوم",
+      "en": "Follow for a new weird fact every day"
+    }
+  },
+  "categories": {
+    "planets": {
+      "ar": "كواكب",
+      "en": "PLANETS"
+    },
+    "animals": {
+      "ar": "حيوانات",
+      "en": "ANIMALS"
+    },
+    "space": {
+      "ar": "الفضاء",
+      "en": "SPACE"
+    }
+  },
+  "facts": [
+    {
+      "id": "venus-day-longer-than-year",
+      "category": "planets",
+      "hooks": {
+        "contradiction": {
+          "ar": "اليوم على كوكب الزهرة أطول من السنة!",
+          "en": "A day on Venus is longer than its year!"
+        },
+        "question": {
+          "ar": "تخيل يوم أطول من السنة كلها؟",
+          "en": "What if one day lasted longer than a whole year?"
+        },
+        "number": {
+          "ar": "٢٤٣ يومًا أرضيًا لدورة واحدة فقط!",
+          "en": "243 Earth days for ONE spin!"
+        }
+      },
+      "default_hook": "contradiction",
+      "lines": {
+        "ar": [
+          "كوكب الزهرة يدور حول نفسه دورة واحدة كل ٢٤٣ يومًا أرضيًا.",
+          "لكنه يكمل دورته حول الشمس في ٢٢٥ يومًا فقط.",
+          "يعني اليوم عليه أطول من السنة كلها!",
+          "والأغرب أنه يدور بالعكس، فالشمس تشرق من الغرب وتغرب في الشرق."
+        ],
+        "en": [
+          "Venus takes 243 Earth days to spin around once.",
+          "But it circles the Sun in just 225 Earth days.",
+          "So one day there is longer than its whole year!",
+          "Even weirder, it spins backward, so the Sun rises in the west and sets in the east."
+        ]
+      },
+      "claims": "Rotation 243 Earth days (NASA calls this the Venus 'day'); orbit 225 Earth days; sunrise to sunset is 117 Earth days (not used in the video to avoid confusion); retrograde spin, Sun rises in the west.",
+      "source": {
+        "name": "NASA Science: Venus Facts",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "also": [
+          "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+        ],
+        "checked": "2026-11-27"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "file": "venus_south_pole.jpg",
+          "url": "https://images-assets.nasa.gov/image/PIA00008/PIA00008~orig.jpg",
+          "title": "Hemispheric View of Venus Centered at the South Pole (PIA00008)",
+          "credit": "NASA/JPL",
+          "license": "Public domain (NASA)",
+          "page": "https://images.nasa.gov/details/PIA00008"
+        },
+        {
+          "kind": "image",
+          "file": "venus_global.jpg",
+          "url": "https://images-assets.nasa.gov/image/PIA00257/PIA00257~orig.jpg",
+          "title": "Venus - Computer Simulated Global View Centered at 0 Degrees East Longitude (PIA00257)",
+          "credit": "NASA/JPL",
+          "license": "Public domain (NASA)",
+          "page": "https://images.nasa.gov/details/PIA00257"
+        }
+      ]
+    },
+    {
+      "id": "octopus-three-hearts",
+      "category": "animals",
+      "hooks": {
+        "number": {
+          "ar": "هذا الحيوان عنده ٣ قلوب!",
+          "en": "This animal has 3 hearts!"
+        },
+        "question": {
+          "ar": "أي حيوان دمه أزرق وعنده ثلاثة قلوب؟",
+          "en": "Which animal has blue blood and three hearts?"
+        }
+      },
+      "default_hook": "number",
+      "lines": {
+        "ar": [
+          "الأخطبوط عنده ثلاثة قلوب.",
+          "قلبان يدفعان الدم إلى الخياشيم، والقلب الثالث يضخه إلى باقي الجسم.",
+          "ودمه أزرق، لأنه يحمل الأكسجين بمادة فيها نحاس بدل الحديد."
+        ],
+        "en": [
+          "An octopus has three hearts.",
+          "Two push blood through the gills, and the third pumps it to the rest of the body.",
+          "And its blood is blue, because it carries oxygen with a copper-based molecule."
+        ]
+      },
+      "claims": "Three hearts (two branchial, one systemic): Smithsonian Ocean. Blue copper-based hemocyanin: Shedd Aquarium (second source, same fact).",
+      "source": {
+        "name": "Smithsonian Ocean: Octopuses, Squids and Relatives",
+        "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+        "also": [
+          "https://www.sheddaquarium.org/stories/eight-strange-and-wonderful-facts-about-octopuses"
+        ],
+        "checked": "2026-11-27"
+      },
+      "media": [
+        {
+          "kind": "video",
+          "file": "octopus_emso.webm",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/An_octopus_is_visiting_the_EMSO-Mol%C3%A8ne_observatory_%28Ifremer_00384-49520%29.webm",
+          "title": "An octopus is visiting the EMSO-Molene observatory (Ifremer 00384-49520)",
+          "credit": "Ifremer / EMSO-Molene observatory via Wikimedia Commons",
+          "license": "CC BY 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:An_octopus_is_visiting_the_EMSO-Mol%C3%A8ne_observatory_(Ifremer_00384-49520).webm",
+          "start": 0,
+          "max_seconds": 30,
+          "pre_crop": "crop=1280:704:0:12"
+        }
+      ]
+    },
+    {
+      "id": "neutron-star-teaspoon",
+      "category": "space",
+      "hooks": {
+        "contradiction": {
+          "ar": "ملعقة صغيرة تزن مثل جبل إيفرست!",
+          "en": "One teaspoon that weighs as much as Mount Everest!"
+        },
+        "question": {
+          "ar": "كم تزن ملعقة صغيرة من نجم ميت؟",
+          "en": "How much does a teaspoon of a dead star weigh?"
+        }
+      },
+      "default_hook": "contradiction",
+      "lines": {
+        "ar": [
+          "النجم النيوتروني بقايا نجم ضخم انفجر.",
+          "كتلته أكبر من كتلة الشمس، لكنه بعرض مدينة واحدة تقريبًا.",
+          "وملعقة صغيرة من مادته تزن كجبل إيفرست!"
+        ],
+        "en": [
+          "A neutron star is what is left after a huge star explodes.",
+          "It packs more mass than the Sun into a ball about as wide as one city.",
+          "A single teaspoon of its matter would weigh as much as Mount Everest!"
+        ]
+      },
+      "claims": "NASA: more mass than the Sun in a sphere about as wide as Manhattan is long; one teaspoon of matter would weigh as much as Mount Everest.",
+      "source": {
+        "name": "NASA Science: What's Inside a Dead Star?",
+        "url": "https://science.nasa.gov/universe/stories/quick-reads/whats-inside-a-dead-star/",
+        "also": [],
+        "checked": "2026-11-27"
+      },
+      "media": [
+        {
+          "kind": "image",
+          "file": "neutron_star_types.jpg",
+          "url": "https://images-assets.nasa.gov/image/PIA23863/PIA23863~orig.jpg",
+          "title": "Different Types of Neutron Stars, illustration (PIA23863)",
+          "credit": "NASA/JPL-Caltech",
+          "license": "Public domain (NASA)",
+          "page": "https://images.nasa.gov/details/PIA23863"
+        }
+      ]
+    }
+  ]
+}
