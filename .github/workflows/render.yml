@@ -1,0 +1,40 @@
+name: Render a weird-facts short
+on:
+  workflow_dispatch:
+    inputs:
+      fact_id:
+        description: "Fact id from data/facts.json"
+        required: true
+        default: "venus-day-longer-than-year"
+      lang:
+        description: "ar or en"
+        required: true
+        default: "ar"
+      hook:
+        description: "question, number or contradiction (blank = fact default)"
+        required: false
+        default: ""
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Check facts, sources and licenses
+        run: python scripts/check_facts.py
+      - name: Download fonts and open-license media
+        run: python scripts/fetch_assets.py "${{ inputs.fact_id }}"
+      - name: Render
+        run: |
+          if [ -n "${{ inputs.hook }}" ]; then H="--hook ${{ inputs.hook }}"; fi
+          python build_video.py "${{ inputs.fact_id }}" --lang "${{ inputs.lang }}" $H
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ inputs.fact_id }}-${{ inputs.lang }}
+          path: out/*.mp4
