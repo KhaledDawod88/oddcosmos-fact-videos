@@ -7,9 +7,9 @@ on:
         required: true
         default: "venus-day-longer-than-year"
       lang:
-        description: "ar or en"
+        description: "en or ar"
         required: true
-        default: "ar"
+        default: "en"
       hook:
         description: "question, number or contradiction (blank = fact default)"
         required: false
