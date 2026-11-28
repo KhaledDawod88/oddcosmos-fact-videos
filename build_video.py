@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Render one weird-facts short (1080x1920, 30 fps) from data/facts.json.
 
-  python build_video.py venus-day-longer-than-year --lang ar --hook contradiction
+  python build_video.py venus-day-longer-than-year --hook contradiction   # English (default)
+  python build_video.py venus-day-longer-than-year --lang ar               # Arabic
 
 Pipeline: free TTS (edge-tts, no key) -> scene timing from audio length ->
 Pillow draws each frame (Ken Burns on photos, looped video clips, hook punch,
@@ -251,7 +252,7 @@ def build(fact, data, lang, hook_type, out):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("fact_id")
-    ap.add_argument("--lang", choices=["ar", "en"], default="ar")
+    ap.add_argument("--lang", choices=["en", "ar"], default="en")
     ap.add_argument("--hook", help="question | number | contradiction (default: the fact's default_hook)")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
