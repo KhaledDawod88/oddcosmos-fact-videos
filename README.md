@@ -1,6 +1,6 @@
 # oddcosmos-fact-videos
 
-Turns a data file of true, sourced "weirdest facts in the universe" (animals, planets, space and more) into vertical 1080x1920 short videos. Each video opens with a hook in the first second, then states the fact over open-license footage of the thing it talks about, with a free AI voice and handwriting-style text that writes itself in the lower part of the screen. Arabic (default) and English. Free tools only, no API keys.
+Turns a data file of true, sourced "weirdest facts in the universe" (animals, planets, space and more) into vertical 1080x1920 short videos. Each video opens with a hook in the first second, then states the fact over open-license footage of the thing it talks about, with a free AI voice and handwriting-style text that writes itself in the lower part of the screen. English (default) and Arabic with `--lang ar`. Free tools only, no API keys.
 
 ## How a video is built
 
@@ -16,7 +16,7 @@ The text is drawn with Pillow and libraqm, so Arabic letters join and run right 
 pip install -r requirements.txt      # Pillow, edge-tts. Also needs ffmpeg
 python scripts/check_facts.py        # every fact needs a source URL, a check date, licensed media
 python scripts/fetch_assets.py       # fonts and media into assets/
-python build_video.py venus-day-longer-than-year --lang ar --hook contradiction
+python build_video.py venus-day-longer-than-year --hook contradiction   # English; add --lang ar for Arabic
 ```
 
 The MP4 lands in `out/`. About 35 seconds of video takes under two minutes on one CPU core.
